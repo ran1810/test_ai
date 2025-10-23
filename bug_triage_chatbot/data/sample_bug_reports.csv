@@ -1,0 +1,11 @@
+description,severity,assigned_team
+"Login button not working on homepage",High,login
+"UI elements are misaligned on profile page",Medium,UI
+"Database connection timeout on report generation",High,SQL
+"Incorrect error message displayed for invalid input",Medium,error
+"Tooltip text is cut off in settings menu",Low,tooltip
+"Authentication failed for new user registration",High,authentication
+"Application crashes when submitting form with empty fields",High,error
+"Slow performance when loading large datasets",Medium,Backend Team
+"Incorrect data displayed in user profile",High,Database Team
+"Styling issues on mobile view",Low,Frontend Team
